@@ -16,5 +16,5 @@ My personal portfolio website showcasing my profile, skills, experience, project
 
 **Thallapally Mahesh Goud**
 
-[GitHub](https://github.com/thallapallymahesh) ·
+[GitintHub](https://github.com/thallapallymahesh) ·
 [LinkedIn](https://www.linkedin.com/in/thallapally-mahesh-goud-1b69263b6/)
